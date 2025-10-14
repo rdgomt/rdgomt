@@ -1,6 +1,6 @@
 ### Hi 👋
 
-#### I'm a software engineer from Brazil working mostly with mobile and web applications. 
+#### I'm a brazilian software engineer with expertise in mobile and web development. 
 
 - I’m currently working on a travel agency platform called [Teresa Perez Collection](https://teresaperezcollection.com/).
 - Other projects that I worked on include: [Oncoclínicas por Você](https://apps.apple.com/br/app/oncocl%C3%ADnicas-por-voc%C3%AA/id6444621218?l=en), [Situs Arqueologia](https://situsarqueologia.com.br), [Puravida](https://play.google.com/store/apps/details?id=br.com.puravida), [SIGBio-RS](https://gis.fepam.rs.gov.br/sigbio/).
