@@ -4,7 +4,7 @@
 
 - I’m currently working on a multichannel customer service platform called [Orpen](https://orpen.com.br/).
 - My main skills are frontend oriented, but I have experience with the entire app development and publishing flow.
-- I’m currently studying IA, Software Factories, Software Design, Clean Architecture, Domain Driven Design.
+- I’m currently studying Software Factories powered by AI, Software Design, Clean Architecture, Domain Driven Design.
 - Fun facts: I graduated in environmental engineering in college and I love working with maps and geospatial data.
 
 My [stars](https://github.com/rdgomt?tab=stars) are some of the packages I've used at some time.
